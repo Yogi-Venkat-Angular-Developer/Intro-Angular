@@ -1,0 +1,21 @@
+
+.app{
+  height: 320;
+  width: 210;
+  background-color: lightcoral;
+  border: 20px solid black;
+  border-radius: 23px;
+  margin: 9px;
+  text-align: center;
+}
+img{
+  width: 210px;
+  height: 290px;
+  text-align: center;
+  margin: 6px;
+  border-radius: 20px;
+}
+
+h3{
+  font-size: 23px;
+}
